@@ -1,15 +1,10 @@
-'''
-
-                            Online Python Compiler.
-                Code, Compile, Run and Debug python program online.
-Write your code in this editor and press "Run" button to execute it.
-
-'''
-
 import streamlit as st
 
 # Main header - replace with your full name
 st.header("CHRISTIAN JAMES T. BERNALES")
+
+# Profile photo (photo.jpg must be in the same folder as app.py)
+st.image("photo.jpg", caption="Christian James T. Bernales", width=200)
 
 st.title("Student Information App")
 st.write("Welcome to my first Streamlit application!")
